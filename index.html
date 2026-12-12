@@ -1,1 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Harmony Hub</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div class="menu-container">
+      <button id="main-menu-button" class="menu-toggle-button">&#9776; Menu</button>
+      <nav id="dropdown-menu" class="dropdown-content">
+        <button id="home-nav-button">Home</button>
+        <button id="music-nav-button">Music</button>
+        <button id="about-nav-button">About</button>
+        <button id="help-nav-button">How Can You Help?</button>
+      </nav>
+    </div>
 
+    <div id="app-container">
+      <header>
+        <h1>Harmony Hub: Your Daily Stress Reliever</h1>
+      </header>
+
+      <main>
+        <section id="home-page" class="page-content">
+          <h2>Welcome to Harmony Hub!</h2>
+          <p>Your personal oasis for relaxation and focus. Select music to begin your journey.</p>
+          <p>Harmony Hub is designed to help you find peace and reduce stress through soothing music. Whether you're studying, working, or just need a moment of calm, our curated sounds are here to help.</p>
+          <p>Explore our music library by clicking on the 'Music' button in the menu. Choose from a variety of calming tracks like forest sounds, ocean waves, and gentle rain to create your perfect serene environment.</p>
+          <p>Ready to relax? Just navigate to the Music page and select your first track!</p>
+        </section>
+
+        <section id="music-page" class="page-content" style="display: none;">
+          <section id="music-selection">
+            <h2>Browse Music</h2>
+            <div id="music-list">
+              <!-- Music tracks will go here -->
+              <div class="music-track-card" data-title="Forest Sounds" data-artist="Nature's Embrace" data-image="6.png" data-duration="104">
+                <img src="6.png" alt="Forest Sounds by Nature's Embrace" class="track-image" width="300" height="200">
+                <p class="track-title">Forest Sounds</p>
+                <p class="track-artist">Author: Nature's Embrace</p>
+              </div>
+              <div class="music-track-card" data-title="Ocean Waves" data-artist="Calm Waters" data-image="7.png" data-duration="395">
+                <img src="7.png" alt="Ocean Waves by Calm Waters" class="track-image" width="300" height="200">
+                <p class="track-title">Ocean Waves</p>
+                <p class="track-artist">Author: Calm Waters</p>
+              </div>
+              <div class="music-track-card" data-title="Gentle Rain" data-artist="Soothing Drops" data-image="8.png" data-duration="249">
+                <img src="8.png" alt="Gentle Rain by Soothing Drops" class="track-image" width="300" height="200">
+                <p class="track-title">Gentle Rain</p>
+                <p class="track-artist">Author: Soothing Drops</p>
+              </div>
+              <div class="music-track-card" data-title="Mountain Breeze" data-artist="Peak Serenity" data-image="10.png" data-duration="523">
+                <img src="10.png" alt="Mountain Breeze by Peak Serenity" class="track-image" width="300" height="200">
+                <p class="track-title">Mountain Breeze</p>
+                <p class="track-artist">Author: Peak Serenity</p>
+              </div>
+            </div>
+          </section>
+          <section id="music-player" style="display: none;">
+            <button id="exit-player-button" class="exit-button">X</button>
+            <h2>Now Playing</h2>
+            <div id="current-track-info">
+              <p id="track-title">Select a song to play</p>
+              <p id="artist-name"></p>
+              <p id="track-duration"></p>
+            </div>
+            <div id="progress-container">
+              <span id="current-time">0:00</span>
+              <input type="range" id="progress-slider" value="0" min="0" max="100">
+              <span id="total-time">0:00</span>
+            </div>
+            <div id="player-controls">
+              <!-- Play/Pause/Stop buttons will go here -->
+              <button id="play-button">Play</button>
+              <button id="pause-button">Pause</button>
+            </div>
+          </section>
+        </section>
+
+        <section id="about-page" class="page-content" style="display: none;">
+          <h2>About Harmony Hub</h2>
+          <p>Harmony Hub is designed to help students and workers find peace and reduce stress through soothing music. Our mission is to provide a tranquil audio experience to enhance focus and well-being.</p>
+          <p>We understand the pressures of daily life, whether it's deadlines at work or exams at school. That's why Harmony Hub offers a curated selection of calming sounds, from gentle rain to serene ocean waves, to create your perfect escape.</p>
+          <p>Explore our music library, find your favorite tracks, and let us help you find your moment of calm. Harmony Hub is your companion for a more focused and peaceful day.</p>
+          <p>Our goal is to create a serene digital space where you can escape daily pressures and rejuvenate your mind. We believe that a few minutes of calm can make a significant difference in your overall well-being and productivity.</p>
+          <p>Thank you for choosing Harmony Hub to be part of your journey towards a more peaceful and focused life!</p>
+        </section>
+
+        <section id="help-page" class="page-content" style="display: none;">
+          <h2>How Can You Help?</h2>
+          <p>Harmony Hub is a community-driven project, and your support helps us grow and continue providing a peaceful experience.</p>
+          <ul>
+            <li><strong>Share with Friends:</strong> Spread the word about Harmony Hub to anyone who might benefit from a moment of calm.</li>
+            <li><strong>Give Feedback:</strong> Let us know your thoughts, suggestions, or any issues you encounter. Your feedback is invaluable!</li>
+            <li><strong>Suggest Music:</strong> If you have calming music or soundscapes you'd love to hear on Harmony Hub, send us your suggestions.</li>
+            <li><strong>Contribute Content:</strong> If you're a sound artist or composer and would like to share your work, please reach out!</li>
+          </ul>
+          <p>Together, we can make Harmony Hub an even better place for relaxation and focus. Thank you for being a part of our journey!</p>
+        </section>
+      </main>
+
+      <div id="loading-screen" style="display: none;">
+        <p>Loading...</p>
+      </div>
+      <div id="error-message" style="display: none;">
+        <p>An error occurred.</p>
+      </div>
+
+      <footer>
+        <p>&copy; 2026 Harmony Hub. All rights reserved.</p>
+      </footer>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
